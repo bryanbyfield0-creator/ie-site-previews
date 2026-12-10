@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- PREVIEW ONLY: remove noindex at launch -->
+<meta name="robots" content="noindex, nofollow">
+<title>Engelmann Cellars | Boutique Winery &amp; Vineyard Park in Fresno, CA</title>
+<meta name="description" content="Boutique wines from local grapes, hand-processed in the vineyards of the Fresno countryside. Wine tasting every Saturday and Sunday 12–5 PM, live music, weddings and the Cellar Door Club.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--night:#14070f;--plum:#3a0f26;--wine:#7b1739;--gold:#e8b24a;--cream:#fbf4e8;--sage:#2f4a35}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 Outfit,system-ui,sans-serif;color:var(--cream);background:var(--night);overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.05;margin:0 0 .45em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.pv{background:var(--gold);color:#1b0c00;text-align:center;font-size:13px;font-weight:600;padding:8px 14px}
+header{position:sticky;top:0;z-index:30;background:rgba(20,7,15,.88);backdrop-filter:blur(10px);border-bottom:1px solid rgba(232,178,74,.25)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;color:var(--cream);text-decoration:none}
+.logo i{width:42px;height:42px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font-family:"Playfair Display";font-style:italic;font-weight:900;color:var(--gold);font-size:22px}
+.logo b{font-family:"Playfair Display";font-size:22px;letter-spacing:.02em}
+.logo small{display:block;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.links{display:flex;gap:26px;align-items:center}
+.links a{color:var(--cream);text-decoration:none;font-weight:500;font-size:15px;opacity:.9}
+.btn{display:inline-block;background:var(--gold);color:#1b0c00!important;text-decoration:none;font-weight:800;padding:14px 26px;border-radius:999px;border:2px solid var(--gold);transition:.2s;letter-spacing:.01em}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--gold)}
+.btn.line{background:transparent;color:var(--cream)!important;border-color:rgba(251,244,232,.6)}
+.links .btn{padding:10px 20px;font-size:14px}
+.mnav{display:none}
+.hero{position:relative;padding:80px 0 110px;background:radial-gradient(1200px 600px at 75% 30%,#5a1634 0%,transparent 60%),radial-gradient(800px 500px at 10% 90%,#2a0c1d 0%,transparent 70%),var(--night);overflow:hidden}
+.hero .g{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.kick{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.hero h1{font-size:clamp(50px,7.4vw,104px);font-weight:900;margin:18px 0}
+.hero h1 em{color:var(--gold)}
+.hero p{font-size:20px;opacity:.85;max-width:540px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.open{display:inline-flex;gap:12px;align-items:center;margin-top:36px;padding:12px 18px;border:1px solid rgba(232,178,74,.4);border-radius:14px;font-size:15px}
+.open:before{content:"";width:10px;height:10px;border-radius:50%;background:#6fdc8c;box-shadow:0 0 0 5px rgba(111,220,140,.18)}
+.collage{position:relative;height:540px}
+.collage img{position:absolute;object-fit:cover;border:6px solid var(--cream);box-shadow:0 30px 60px -20px #000}
+.c1{width:62%;height:330px;right:0;top:0;transform:rotate(3deg)}
+.c2{width:56%;height:250px;left:0;top:170px;transform:rotate(-4deg);z-index:2}
+.c3{width:52%;height:220px;right:6%;bottom:0;transform:rotate(2deg)}
+.seal{position:absolute;z-index:3;left:44%;top:40px;width:120px;height:120px;border-radius:50%;background:var(--wine);display:grid;place-items:center;text-align:center;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;border:2px dashed var(--gold)}
+.seal b{display:block;font-family:"Playfair Display";font-size:34px;letter-spacing:0;color:var(--gold)}
+section{padding:100px 0}
+.sh{text-align:center;max-width:760px;margin:0 auto 54px}
+.sh h2{font-size:clamp(38px,5.4vw,66px)}
+.sh p{opacity:.8;font-size:18px}
+.xmas{background:linear-gradient(180deg,var(--plum),var(--night))}
+.shows{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:26px;align-items:stretch}
+.feature{background:var(--cream);color:var(--night);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.feature img{width:100%;height:300px;object-fit:cover}
+.feature div{padding:26px}
+.feature h3{font-size:30px}
+.show{position:relative;border-radius:22px;overflow:hidden;background:#000;min-height:420px}
+.show img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.show span{position:absolute;left:16px;top:16px;background:var(--gold);color:#1b0c00;font-weight:800;border-radius:999px;padding:6px 14px;font-size:14px}
+.rsvp{margin-top:34px;text-align:center;font-size:18px}
+.rsvp a{color:var(--gold);font-weight:700}
+.gens{background:var(--cream);color:var(--night)}
+.gens .sh p{opacity:.75}
+.gl{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:g}
+.gl article{border-top:6px solid var(--wine);padding-top:18px}
+.gl b{font-family:"Playfair Display";font-size:58px;font-weight:900;color:var(--wine);line-height:1}
+.gl h3{font-size:22px;margin:10px 0 6px}
+.gl p{font-size:15px;margin:0;color:#4a3a40}
+.park{display:grid;grid-template-columns:1fr 1fr;min-height:560px}
+.park .ph{background:url(img/park-drone.jpg) center/cover}
+.park .tx{background:var(--sage);padding:70px 56px;display:flex;flex-direction:column;justify-content:center}
+.park h2{font-size:clamp(36px,4.6vw,58px)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.stats div{background:rgba(0,0,0,.2);border-radius:16px;padding:18px}
+.stats b{display:block;font-family:"Playfair Display";font-size:34px;color:var(--gold)}
+.stats span{font-size:14px;opacity:.85}
+.club{background:radial-gradient(900px 500px at 50% 0,#4a1230,var(--night))}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.tier{border:1px solid rgba(232,178,74,.35);border-radius:24px;padding:34px;text-align:center;background:rgba(255,255,255,.03)}
+.tier.pop{background:var(--wine);border-color:var(--gold);transform:translateY(-12px)}
+.tier b{font-family:"Playfair Display";font-size:84px;line-height:1;color:var(--gold);display:block}
+.tier h3{font-size:24px}
+.perks{max-width:880px;margin:46px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:12px 30px;list-style:none;padding:0}
+.perks li{padding-left:30px;position:relative}.perks li:before{content:"🍷";position:absolute;left:0}
+.wed{background:var(--cream);color:var(--night)}
+.wed .g{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.wed .pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.wed .pics img{width:100%;height:240px;object-fit:cover;border-radius:18px}
+.wed .pics img:first-child{grid-column:1/3;height:300px}
+form{background:#fff;border-radius:24px;padding:34px;box-shadow:0 30px 60px -30px rgba(58,15,38,.45)}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:13px 14px;border:2px solid #e8dccb;border-radius:12px;font:inherit;background:#fffdf9}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--wine)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;margin-top:20px;cursor:pointer;font-size:17px;background:var(--wine);border-color:var(--wine);color:#fff!important}
+.note{font-size:13px;color:#6b5a60;margin-top:10px}
+#ok{display:none;background:#eaf5ec;border:2px solid #2f7a45;border-radius:12px;padding:12px;margin-top:12px;font-size:15px}
+.visit .g{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.visit h2{font-size:clamp(36px,5vw,62px)}
+.vbox{background:var(--plum);border-radius:24px;padding:34px;border:1px solid rgba(232,178,74,.35)}
+.vbox dt{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.vbox dd{margin:4px 0 18px;font-size:18px}
+.vbox a{color:var(--cream)}
+footer{border-top:1px solid rgba(232,178,74,.25);padding:36px 0;font-size:14px;opacity:.8}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+@media(max-width:960px){
+ .links{display:none}.mnav{display:block;position:relative}
+ .mnav summary{list-style:none;cursor:pointer;font-weight:600;border:1px solid var(--gold);border-radius:999px;padding:8px 16px;color:var(--gold)}
+ .mnav summary::-webkit-details-marker{display:none}
+ .mnav nav{position:absolute;right:0;top:50px;background:var(--plum);border:1px solid var(--gold);border-radius:16px;width:230px;display:flex;flex-direction:column;overflow:hidden}
+ .mnav nav a{padding:13px 18px;color:var(--cream);text-decoration:none;border-bottom:1px solid rgba(232,178,74,.2)}
+ .hero{padding:48px 0 70px}
+ .hero .g,.park,.wed .g,.visit .g{grid-template-columns:1fr}
+ .collage{height:430px}.c1{height:250px}.c2{height:200px;top:150px}.c3{height:170px}
+ .seal{width:96px;height:96px;left:38%;top:20px;font-size:10px}.seal b{font-size:26px}
+ .shows,.tiers{grid-template-columns:1fr}.tier.pop{transform:none}
+ .show{min-height:460px}
+ .gl{grid-template-columns:1fr 1fr}
+ .park .ph{min-height:300px}.park .tx{padding:48px 24px}
+ .stats{grid-template-columns:1fr 1fr 1fr;gap:10px}.stats div{padding:12px}.stats b{font-size:26px}
+ .perks,.two{grid-template-columns:1fr}
+ section{padding:70px 0}
+ form{padding:24px}
+}
+@media(max-width:480px){.gl{grid-template-columns:1fr}.stats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="pv">Website preview prepared for Engelmann Cellars by Bryan Byfield, Clear Site Solutions. Not the official site yet.</div>
+<header><div class="wrap nav">
+ <a class="logo" href="#top"><i>E</i><span><b>Engelmann Cellars</b><small>Fresno · Since 2000</small></span></a>
+ <nav class="links"><a href="#music">Live Music</a><a href="#story">Our Story</a><a href="#club">Wine Club</a><a href="#weddings">Weddings</a><a href="#visit">Visit</a><a class="btn" href="https://www.engelmanncellars.com/Our-Wines">Shop Wines</a></nav>
+ <details class="mnav"><summary>Menu</summary><nav><a href="#music">Live Music</a><a href="#story">Our Story</a><a href="#club">Wine Club</a><a href="#weddings">Weddings</a><a href="#visit">Visit</a><a href="https://www.engelmanncellars.com/Our-Wines">Shop Wines</a></nav></details>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap g">
+ <div>
+  <span class="kick">Boutique winery · Fresno countryside</span>
+  <h1>Wine, music &amp; <em>the vineyard park.</em></h1>
+  <p>Premium wines from local grapes, hand-processed in our boutique winery, an old raisin shed built on the family vineyard in 1957.</p>
+  <div class="cta"><a class="btn" href="#music">See this month’s music</a><a class="btn line" href="#visit">Plan your visit</a></div>
+  <div class="open">Tasting every Saturday &amp; Sunday, 12–5 PM · weekdays by appointment</div>
+ </div>
+ <div class="collage">
+  <img class="c1" src="img/stage.jpg" alt="Concert on the Engelmann Cellars stage" width="450" height="255">
+  <img class="c2" src="img/lawn.jpg" alt="Friends with wine on the lawn" width="450" height="450">
+  <img class="c3" src="img/park-crowd.jpg" alt="Crowd in the Vineyard Park" width="450" height="252">
+  <div class="seal"><div><b>4</b>generations<br>of growers</div></div>
+ </div>
+</div></section>
+
+<section class="xmas" id="music"><div class="wrap">
+ <div class="sh"><span class="kick">December in the Barrel Room</span><h2>Christmas in the Cellar</h2><p>The nutcrackers are standing guard, the tree is twinkling and the Sunday Holiday Music Series runs 1–4 PM. All ages welcome.</p></div>
+ <div class="shows">
+  <div class="feature"><img src="img/christmas-cellar.jpg" alt="Christmas in the Cellar Sunday Holiday Music Series" width="500" height="409"><div><h3>Sunday Holiday Music Series</h3><p>Free admission · all ages · dogs on leash welcome. Wine, beer and non-alcoholic drinks available. Bring your favorite snacks and a chair. Outside food is welcome.</p></div></div>
+  <div class="show"><img src="img/jj-brown.jpg" alt="JJ Brown, December 13th, 1pm to 4pm" loading="lazy" width="450" height="562"><span>Sun, Dec 13</span></div>
+  <div class="show"><img src="img/travis-brooks.jpg" alt="Travis Brooks, December 20th, 1pm to 4pm" loading="lazy" width="250" height="312"><span>Sun, Dec 20</span></div>
+ </div>
+ <p class="rsvp">Reservations highly recommended. RSVP by texting <a href="sms:+15592749463">559-274-9463</a>. Reservations close Saturday at noon before Sunday’s show.</p>
+</div></section>
+
+<section class="gens" id="story"><div class="wrap">
+ <div class="sh"><span class="kick" style="color:var(--wine)">Our story</span><h2>Four generations on Rolinda Avenue.</h2><p>Grape growing in Fresno County since the early 1900s.</p></div>
+ <div class="gl">
+  <article><b>1900</b><h3>Henry &amp; Elizabeth</h3><p>Immigrants from the Volga River region settle in Fresno and begin the family’s long history of grape growing.</p></article>
+  <article><b>1932</b><h3>Phillip &amp; Rose</h3><p>Buy 40 acres on Rolinda, where the winery stands today, and make wine for family and friends.</p></article>
+  <article><b>1957</b><h3>The raisin shed</h3><p>Grandfather builds the shed on the family vineyard that would one day become the winery.</p></article>
+  <article><b>2000</b><h3>Bret &amp; Elainea</h3><p>Bret, a Fresno State enology graduate, founds Engelmann Cellars. Today he runs it with Elainea.</p></article>
+ </div>
+</div></section>
+
+<div class="park"><div class="ph" role="img" aria-label="Aerial view of the Vineyard Park"></div><div class="tx">
+ <span class="kick">The Vineyard Park</span><h2>Bring a blanket. We’ll bring the music.</h2>
+ <p>Two acres of green grass and more than 30 shade trees, a 32′ × 20′ stage, and line-array sound with light shows to rival any concert. No matter where you sit, they’re all great seats.</p>
+ <div class="stats"><div><b>2</b><span>acres of lawn</span></div><div><b>30+</b><span>shade trees</span></div><div><b>32′×20′</b><span>stage</span></div></div>
+</div></div>
+
+<section class="club" id="club"><div class="wrap">
+ <div class="sh"><span class="kick">Cellar Door Club</span><h2>Free to join. 20% off, always.</h2><p>Four shipments a year (February, April, August and November) of wines you won’t find at every grocery store in town.</p></div>
+ <div class="tiers">
+  <div class="tier"><b>4</b><h3>bottles per shipment</h3><p>All wines or red only.</p></div>
+  <div class="tier pop"><b>6</b><h3>bottles per shipment</h3><p>All wines or red only.</p></div>
+  <div class="tier"><b>12</b><h3>bottles per shipment</h3><p>All wines or red only.</p></div>
+ </div>
+ <ul class="perks"><li>20% off club shipments and any wine at the winery</li><li>No cover at Friday Night Wine Tasting events, May–September</li><li>First access to select wines before release</li><li>Early invitations to events, before they sell out</li><li>Access to limited Library Wines from early vintages</li><li>Pick up at the winery and save the shipping</li></ul>
+ <p style="text-align:center;margin-top:36px"><a class="btn" href="https://www.engelmanncellars.com/Cellar-Door-Club">Join the club</a></p>
+</div></section>
+
+<section class="wed" id="weddings"><div class="wrap g">
+ <div><span class="kick" style="color:var(--wine)">Weddings &amp; private events</span><h2 style="font-size:clamp(36px,4.8vw,58px)">Say “I do” in the vineyard.</h2>
+  <p>Imagine 1½ acres of sprawling lawn, shade trees and a Fresno countryside sunset, with a few hundred of your closest friends. Our Vineyard Park and Vineyard Pavilion are perfect for weddings, family reunions and special events. Venue only: bring your own planner, caterer and band, or ask for our recommendations.</p>
+  <div class="pics"><img src="img/ceremony.jpg" alt="Wedding ceremony at Engelmann Cellars" loading="lazy" width="550" height="225"><img src="img/wedding.jpg" alt="Couple at Engelmann Cellars" loading="lazy" width="400" height="267"><img src="img/tasting-room.jpg" alt="Engelmann Cellars tasting room" loading="lazy" width="264" height="394"></div>
+ </div>
+ <form id="inq" novalidate>
+  <h3 style="font-size:30px">Check a date</h3><p style="margin:0;color:#6b5a60">Tell us about your event and your preferred date.</p>
+  <div class="two"><div><label for="n">Your name</label><input id="n" autocomplete="name"></div><div><label for="e">Email</label><input id="e" type="email" autocomplete="email"></div></div>
+  <div class="two"><div><label for="t">Event type</label><select id="t"><option>Wedding</option><option>Family reunion</option><option>Private party</option><option>Corporate event</option></select></div><div><label for="d">Preferred date</label><input id="d" type="date"></div></div>
+  <label for="g">Estimated guests</label><input id="g" inputmode="numeric">
+  <label for="m">Anything else?</label><textarea id="m" rows="3"></textarea>
+  <button class="btn" type="submit">Send my inquiry</button>
+  <div id="ok">Thanks! This is a preview, so nothing was sent. At launch this form will deliver straight to the winery inbox.</div>
+  <p class="note">Preview only: this form is not connected yet. It will be wired to the winery inbox when the site goes live.</p>
+ </form>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap g">
+ <div><span class="kick">Visit the tasting room</span><h2>Look for the windmill.</h2><p style="font-size:19px;opacity:.85">Taste our award-winning wines in the barrel room, kept at 65 degrees year round. Head west on Shaw Ave. 4 miles past Hwy 99, turn left on Rolinda, and we’re 1.75 miles down on the right.</p><a class="btn" href="https://maps.google.com/?q=3275+N+Rolinda+Ave,+Fresno,+CA+93723">Get directions</a></div>
+ <dl class="vbox"><dt>Address</dt><dd>3275 N. Rolinda Ave.<br>Fresno, CA 93723</dd><dt>Tasting</dt><dd>Saturday &amp; Sunday, 12–5 PM<br>Weekdays by appointment</dd><dt>Call</dt><dd><a href="tel:+15592749463">559-274-9463</a></dd><dt>Email</dt><dd><a href="mailto:info@engelmanncellars.com">info@engelmanncellars.com</a></dd></dl>
+</div></section>
+</main>
+<footer><div class="wrap"><div>Engelmann Cellars · 3275 N. Rolinda Ave., Fresno, CA 93723 · Cheers! Bret, Elainea and Landon Engelman</div><div>Preview design by Clear Site Solutions.</div></div></footer>
+<script>document.getElementById('inq').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block'});document.querySelectorAll('details.mnav a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})})</script>
+</body>
+</html>

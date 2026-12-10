@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- PREVIEW ONLY: remove noindex at launch -->
+<meta name="robots" content="noindex, nofollow">
+<title>Dr. John's Auto Clinic | Honest, Reliable Auto Repair in Bellingham, WA</title>
+<meta name="description" content="Honest, reliable auto repair for Bellingham and Whatcom County. ASE Master Certified technicians at 1420 Kentucky Street, Bellingham, WA. Request an appointment online.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--y:#f8c21c;--y2:#ffd85a;--b:#1c3fc2;--b2:#132c8c;--ink:#0d1330;--paper:#fffdf6;--line:#0d1330}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 Rubik,system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1;margin:0 0 .4em;letter-spacing:.01em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.pv{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 14px}
+header{position:sticky;top:0;z-index:40;background:var(--b);color:#fff;border-bottom:4px solid var(--ink)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none}
+.brand span{font-family:"Bowlby One";font-size:22px;line-height:1}
+.brand small{display:block;font:600 12px Rubik;letter-spacing:.18em;text-transform:uppercase;color:var(--y)}
+.brand i{width:46px;height:46px;border-radius:50%;background:var(--y) url(img/mascot.png) center 30%/150% no-repeat;border:3px solid var(--ink)}
+.links{display:flex;gap:24px;align-items:center}
+.links a{color:#fff;text-decoration:none;font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--y);color:var(--ink)!important;text-decoration:none;font-weight:800;padding:15px 24px;border:3px solid var(--ink);border-radius:14px;box-shadow:0 6px 0 var(--ink);transition:.15s;font-size:17px}
+.btn:hover{transform:translateY(3px);box-shadow:0 3px 0 var(--ink)}
+.btn.blue{background:#fff}
+.links .btn{padding:9px 16px;box-shadow:0 4px 0 var(--ink);font-size:15px}
+.mnav{display:none}
+.hero{background:var(--y);position:relative;overflow:hidden;border-bottom:4px solid var(--line)}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:26px;background:repeating-linear-gradient(90deg,var(--ink) 0 26px,#fff 26px 52px),repeating-linear-gradient(90deg,#fff 0 26px,var(--ink) 26px 52px);background-size:100% 13px;background-position:0 0,0 13px;background-repeat:no-repeat}
+.hero .g{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding:70px 0 100px}
+.pill{display:inline-block;background:var(--ink);color:var(--y);font-weight:700;padding:8px 16px;border-radius:999px;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{font-size:clamp(50px,7.4vw,100px);margin:20px 0;color:var(--ink)}
+.hero h1 em{font-style:normal;color:var(--b)}
+.hero p{font-size:20px;max-width:560px;font-weight:500}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.doc{position:relative;justify-self:center}
+.doc .ring{width:min(400px,80vw);aspect-ratio:1/1;border-radius:50%;background:#fff;border:5px solid var(--ink);display:grid;place-items:center;box-shadow:14px 14px 0 var(--b)}
+.doc img{width:78%}
+.doc .bub{position:absolute;right:-10px;top:10px;background:var(--b);color:#fff;border:3px solid var(--ink);border-radius:18px 18px 18px 4px;padding:12px 16px;font-weight:800;transform:rotate(6deg);max-width:200px;font-size:16px}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:4px solid var(--line)}
+.trust div{padding:28px 26px;border-right:4px solid var(--line);display:flex;gap:16px;align-items:center;background:#fff}
+.trust div:last-child{border-right:0}
+.trust b{font-family:"Bowlby One";font-size:40px;color:var(--b);line-height:1}
+.trust span{font-weight:600}
+section{padding:96px 0}
+.sh{text-align:center;max-width:740px;margin:0 auto 50px}
+.sh h2{font-size:clamp(38px,5.4vw,66px)}
+.sh p{font-size:18px;color:#3a4160}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.svc div{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:26px 22px;box-shadow:6px 6px 0 var(--ink);transition:.15s}
+.svc div:hover{background:var(--y2);transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.svc .ic{width:54px;height:54px;border-radius:14px;background:var(--b);display:grid;place-items:center;margin-bottom:16px}
+.svc .ic svg{width:30px;height:30px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:22px}
+.svc p{margin:0;font-size:15px;color:#3a4160}
+.crew{background:var(--b);color:#fff;border-block:4px solid var(--line)}
+.crew .sh p{color:#d6defc}
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.person{background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:20px;overflow:hidden}
+.person .ph{aspect-ratio:4/3;background:var(--y);display:grid;place-items:center;border-bottom:3px solid var(--ink)}
+.person .ph img{width:100%;height:100%;object-fit:cover}
+.person .ph b{font-family:"Bowlby One";font-size:54px;color:var(--ink)}
+.person div.t{padding:18px 20px}
+.person h3{font-size:22px;margin:0 0 4px}
+.person p{margin:0;font-size:15px;color:#3a4160}
+.badge{display:inline-block;margin-top:10px;background:var(--ink);color:var(--y);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:8px}
+.tour{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:200px;gap:14px}
+.tour figure{margin:0;position:relative;border:3px solid var(--ink);border-radius:18px;overflow:hidden}
+.tour img{width:100%;height:100%;object-fit:cover}
+.tour figcaption{position:absolute;left:10px;bottom:10px;background:var(--y);border:2px solid var(--ink);border-radius:10px;padding:4px 10px;font-weight:700;font-size:14px}
+.t1{grid-column:span 3;grid-row:span 2}.t2{grid-column:span 3}.t3{grid-column:span 3}.t4{grid-column:span 2}.t5{grid-column:span 2}.t6{grid-column:span 2}
+.book{background:var(--ink);color:#fff}
+.book .g{display:grid;grid-template-columns:.85fr 1.15fr;gap:50px;align-items:start}
+.book h2{font-size:clamp(40px,5.4vw,68px);color:var(--y)}
+.book p{color:#c9cfe6}
+.dir{margin-top:26px;display:grid;gap:14px}
+.dir div{border:2px solid #2c3561;border-radius:16px;padding:18px 20px}
+.dir b{color:var(--y)}
+.dir ol{margin:8px 0 0;padding-left:20px;color:#c9cfe6;font-size:15px}
+.ticket{background:var(--paper);color:var(--ink);border-radius:22px;padding:34px;position:relative;border:4px solid var(--y)}
+.ticket:before,.ticket:after{content:"";position:absolute;top:50%;width:30px;height:30px;border-radius:50%;background:var(--ink);transform:translateY(-50%)}
+.ticket:before{left:-18px}.ticket:after{right:-18px}
+.ticket h3{font-size:30px}
+label{display:block;font-weight:700;font-size:14px;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:13px 14px;border:3px solid var(--ink);border-radius:12px;font:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--b)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;margin-top:6px}
+.checks label{display:flex;gap:10px;align-items:center;font-weight:500;margin:0;font-size:15px;cursor:pointer}
+.checks input{width:20px;height:20px;accent-color:var(--b)}
+.ticket .btn{width:100%;justify-content:center;margin-top:20px;cursor:pointer;background:var(--b);color:#fff!important}
+.note{font-size:13px;color:#59607d;margin-top:10px}
+#ok{display:none;background:#e6f6e9;border:3px solid #1f7a35;border-radius:12px;padding:12px;margin-top:12px;font-size:15px}
+.contact{background:var(--y);border-top:4px solid var(--line)}
+.contact .g{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.contact .c{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:22px}
+.contact .c small{display:block;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--b)}
+.contact .c a,.contact .c span{font-weight:700;font-size:18px;color:var(--ink);overflow-wrap:anywhere}
+footer{background:var(--ink);color:#aeb6d6;padding:30px 0 34px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.callbar{display:none}
+@media(max-width:980px){
+ .links{display:none}.mnav{display:block;position:relative}
+ .mnav summary{list-style:none;cursor:pointer;background:var(--y);color:var(--ink);font-weight:800;border:3px solid var(--ink);border-radius:12px;padding:7px 14px}
+ .mnav summary::-webkit-details-marker{display:none}
+ .mnav nav{position:absolute;right:0;top:52px;background:#fff;border:3px solid var(--ink);border-radius:16px;width:230px;display:flex;flex-direction:column;overflow:hidden}
+ .mnav nav a{padding:13px 16px;color:var(--ink);text-decoration:none;font-weight:600;border-bottom:2px solid #eee}
+ .hero .g{grid-template-columns:1fr;padding:44px 0 80px;gap:44px}
+ .doc .bub{right:0;top:-10px;font-size:14px}
+ .trust{grid-template-columns:1fr}.trust div{border-right:0;border-bottom:4px solid var(--line)}.trust div:last-child{border-bottom:0}
+ .svc,.people{grid-template-columns:1fr 1fr}
+ .tour{grid-template-columns:1fr 1fr;grid-auto-rows:160px}
+ .t1{grid-column:span 2;grid-row:span 2}.t2,.t3,.t4,.t5,.t6{grid-column:span 1}.t6{grid-column:span 2}
+ .book .g{grid-template-columns:1fr}
+ .contact .g{grid-template-columns:1fr 1fr}
+ section{padding:68px 0}
+ .ticket{padding:24px}
+ body{padding-bottom:70px}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--b);border-top:3px solid var(--ink);padding:10px 14px;gap:10px}
+ .callbar a{flex:1;text-align:center;justify-content:center;padding:12px;font-size:16px}
+}
+@media(max-width:560px){.svc,.people,.two,.three,.checks,.contact .g{grid-template-columns:1fr}.brand span{font-size:18px}}
+</style>
+</head>
+<body>
+<div class="pv">Website preview prepared for Dr. John's Auto Clinic by Bryan Byfield, Clear Site Solutions. Not the official site yet.</div>
+<header><div class="wrap nav">
+ <a class="brand" href="#top"><i></i><span>Dr. John's<small>Auto Clinic</small></span></a>
+ <nav class="links"><a href="#services">Services</a><a href="#crew">Our Crew</a><a href="#tour">Shop Tour</a><a href="#directions">Directions</a><a class="btn" href="#book">Book an appointment</a></nav>
+ <details class="mnav"><summary>Menu</summary><nav><a href="#services">Services</a><a href="#crew">Our Crew</a><a href="#tour">Shop Tour</a><a href="#directions">Directions</a><a href="#book">Book an appointment</a></nav></details>
+</div></header>
+<main id="top">
+<section class="hero" style="padding:0"><div class="wrap g">
+ <div>
+  <span class="pill">Bellingham &amp; Whatcom County</span>
+  <h1>Honest, reliable <em>auto repair.</em></h1>
+  <p>Foreign and domestic repair from ASE Master Certified technicians, at 1420 Kentucky Street, just off I-5 at Iowa Street.</p>
+  <div class="cta"><a class="btn" href="#book">Request an appointment</a><a class="btn blue" href="tel:+13607335646">Call (360) 733-5646</a></div>
+ </div>
+ <div class="doc"><div class="ring"><img src="img/mascot.png" alt="Dr. John's Auto Clinic mascot" width="307" height="283"></div><div class="bub">The doctor is in!</div></div>
+</div></section>
+<div class="trust">
+ <div><b>ASE</b><span>Master Certified technicians</span></div>
+ <div><b>L1</b><span>Advanced diagnostic certification</span></div>
+ <div><b>BTC</b><span>Bellingham Technical College graduates on staff</span></div>
+</div>
+
+<section id="services"><div class="wrap">
+ <div class="sh"><h2>What we fix</h2><p>A full-service shop for foreign and domestic vehicles. Not sure what’s wrong? Tell us the symptom and we’ll diagnose it.</p></div>
+ <div class="svc">
+  <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2c3 4 5 7 5 10a5 5 0 0 1-10 0c0-3 2-6 5-10z"/></svg></span><h3>Oil &amp; filter change</h3><p>With a routine maintenance and lighting inspection.</p></div>
+  <div><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Brake inspection</h3><p>Squeaks, grinding or a soft pedal? We’ll check it out.</p></div>
+  <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></span><h3>Check engine light</h3><p>Advanced diagnostics to find the real cause.</p></div>
+  <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><h3>Won’t start</h3><p>Battery, starter, electrical or fuel. We track it down.</p></div>
+  <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v10"/><circle cx="12" cy="17" r="4"/><path d="M8 7h3M8 10h3"/></svg></span><h3>Cooling &amp; overheating</h3><p>Leaks, overheating and cooling system repair.</p></div>
+  <div><span class="ic"><svg viewBox="0 0 24 24"><circle cx="7" cy="12" r="4"/><circle cx="17" cy="12" r="4"/><path d="M7 8h10M7 16h10"/></svg></span><h3>Timing belt replacement</h3><p>Replaced on schedule, before it becomes a big repair.</p></div>
+  <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 10h18M6 10V7h12v3M5 10l-1 8h16l-1-8"/></svg></span><h3>Engine &amp; HVAC</h3><p>Engine repair, heating and air conditioning.</p></div>
+  <div><span class="ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></span><h3>Everything else</h3><p>Just describe the problem when you book.</p></div>
+ </div>
+</div></section>
+
+<section class="crew" id="crew"><div class="wrap">
+ <div class="sh"><h2>Meet the crew</h2><p>The people who’ll take care of your car.</p></div>
+ <div class="people">
+  <div class="person"><div class="ph"><img src="img/brian-kelly.jpg" alt="Brian Kelly" loading="lazy" width="320" height="240"></div><div class="t"><h3>Brian Kelly</h3><p>Owner / Manager</p></div></div>
+  <div class="person"><div class="ph"><b>KR</b></div><div class="t"><h3>Kelsey Ritland</h3><p>Service Advisor</p><span class="badge">BTC graduate</span></div></div>
+  <div class="person"><div class="ph"><img src="img/mark-tilley.jpg" alt="Mark Tilley" loading="lazy" width="320" height="240"></div><div class="t"><h3>Mark Tilley</h3><p>ASE Master Certified Technician</p><span class="badge">L1 Advanced Diagnostic</span></div></div>
+  <div class="person"><div class="ph"><b>JK</b></div><div class="t"><h3>Justin Kibby</h3><p>ASE Master Certified Technician</p><span class="badge">BTC graduate</span></div></div>
+ </div>
+</div></section>
+
+<section id="tour"><div class="wrap">
+ <div class="sh"><h2>Take the shop tour</h2><p>A comfortable place to wait, and modern, well-equipped service bays.</p></div>
+ <div class="tour">
+  <figure class="t1"><img src="img/shop.jpg" alt="Dr. John's Auto Clinic building on Kentucky Street" loading="lazy" width="456" height="280"><figcaption>1420 Kentucky Street</figcaption></figure>
+  <figure class="t2"><img src="img/in-shop.jpg" alt="Service bays with vehicles on lifts" loading="lazy" width="360" height="288"><figcaption>Well-equipped service bays</figcaption></figure>
+  <figure class="t3"><img src="img/service-desk.jpg" alt="Customer service area" loading="lazy" width="384" height="288"><figcaption>Customer service area</figcaption></figure>
+  <figure class="t4"><img src="img/waiting-area.jpg" alt="Customer waiting area" loading="lazy" width="360" height="288"><figcaption>Waiting area</figcaption></figure>
+  <figure class="t5"><img src="img/tv-lounge.jpg" alt="Waiting area with TV" loading="lazy" width="288" height="360"><figcaption>TV &amp; kids’ area</figcaption></figure>
+  <figure class="t6"><img src="img/bays.jpg" alt="Shop exterior and bay doors" loading="lazy" width="480" height="384"><figcaption>Easy drop-off</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="book" id="book"><div class="wrap g">
+ <div id="directions"><h2>Book it. Drop it off. Done.</h2><p>Request a time online and we’ll confirm with you. Easy to reach from I-5 at Exit 254.</p>
+  <div class="dir">
+   <div><b>From I-5 North</b><ol><li>Take Exit 254 (Iowa Street)</li><li>Right on Iowa Street, east 1 block</li><li>Left on Pacific Street, north 1 block</li><li>Right on Kentucky Street, we’re on the right</li></ol></div>
+   <div><b>From I-5 South</b><ol><li>Take Exit 254 (Ohio / State Street)</li><li>Stay right around McDonald’s, wide U-turn up to Iowa Street</li><li>Right on Iowa, east 2 blocks, then left on Pacific, north 1 block</li><li>Right on Kentucky Street, we’re on the right</li></ol></div>
+  </div>
+ </div>
+ <form class="ticket" id="req" novalidate>
+  <h3>Appointment request</h3>
+  <div class="two"><div><label for="fn">First name</label><input id="fn" autocomplete="given-name"></div><div><label for="ln">Last name</label><input id="ln" autocomplete="family-name"></div></div>
+  <div class="two"><div><label for="ph">Phone</label><input id="ph" type="tel" autocomplete="tel"></div><div><label for="em">Email</label><input id="em" type="email" autocomplete="email"></div></div>
+  <div class="three"><div><label for="vy">Year</label><input id="vy" inputmode="numeric"></div><div><label for="vm">Make</label><input id="vm"></div><div><label for="vo">Model</label><input id="vo"></div></div>
+  <label for="dt">Preferred date &amp; time</label><input id="dt" type="datetime-local">
+  <label>What do you need?</label>
+  <div class="checks"><label><input type="checkbox">Oil &amp; filter change</label><label><input type="checkbox">Brake inspection</label><label><input type="checkbox">Engine will not start</label><label><input type="checkbox">Check engine light is on</label><label><input type="checkbox">Cooling leak / overheating</label><label><input type="checkbox">Timing belt replacement</label></div>
+  <label for="m">Describe the problem</label><textarea id="m" rows="3"></textarea>
+  <button class="btn" type="submit">Send my request</button>
+  <div id="ok">Thanks! This is a preview, so nothing was sent. At launch this form will deliver straight to the shop inbox.</div>
+  <p class="note">Preview only: this form is not connected yet. It will be wired to the shop inbox when the site goes live.</p>
+ </form>
+</div></section>
+
+<section class="contact"><div class="wrap g">
+ <div class="c"><small>Visit</small><span>1420 Kentucky Street<br>Bellingham, WA 98229</span></div>
+ <div class="c"><small>Call</small><a href="tel:+13607335646">(360) 733-5646</a></div>
+ <div class="c"><small>Fax</small><span>(360) 676-4633</span></div>
+ <div class="c"><small>Email</small><a href="mailto:help@djautoclinic.com">help@djautoclinic.com</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><div>Dr. John's Auto Clinic · Honest, reliable auto repair for Bellingham and Whatcom County</div><div>Preview design by Clear Site Solutions.</div></div></footer>
+<div class="callbar"><a class="btn" href="tel:+13607335646">Call</a><a class="btn blue" href="#book">Book</a></div>
+<script>document.getElementById('req').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block'});document.querySelectorAll('details.mnav a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})})</script>
+</body>
+</html>

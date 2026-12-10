@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- PREVIEW ONLY: remove noindex at launch -->
+<meta name="robots" content="noindex, nofollow">
+<title>Amarillo Testing &amp; Engineering (AT&amp;E) | Geotechnical, Structural &amp; Materials Testing</title>
+<meta name="description" content="AT&amp;E: geotechnical and structural engineering, construction phase services and construction materials testing across the Texas Panhandle, South Plains, North Texas and eastern New Mexico since 1972.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--slate:#0e1a22;--slate2:#15262f;--steel:#2a3d48;--red:#d8262f;--red2:#b01c24;--concrete:#e9ecec;--sand:#f6f4ef;--txt:#c9d3d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;color:#17222a;background:var(--sand);overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:800;line-height:.95;margin:0 0 .4em;text-transform:uppercase;letter-spacing:.005em}
+.mono{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px}
+.pv{background:var(--red);color:#fff;font-size:13px;text-align:center;padding:8px 14px}
+header{position:sticky;top:0;z-index:30;background:#fff;border-bottom:4px solid var(--red)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--slate)}
+.brand img{width:52px;height:52px}
+.brand b{font-family:"Barlow Condensed";font-size:22px;line-height:1;text-transform:uppercase;display:block}
+.brand small{font-size:12px;color:#5b6b74}
+.links{display:flex;align-items:center;gap:26px}
+.links a{color:var(--slate);text-decoration:none;font-weight:600;font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff!important;text-decoration:none;font:700 18px "Barlow Condensed";letter-spacing:.06em;text-transform:uppercase;padding:14px 26px;clip-path:polygon(0 0,100% 0,100% 70%,92% 100%,0 100%);transition:.2s}
+.btn:hover{background:var(--red2)}
+.btn.out{background:transparent;box-shadow:inset 0 0 0 2px #fff;clip-path:none}
+.links .btn{padding:10px 18px;font-size:16px}
+.mnav{display:none}
+.hero{position:relative;background:var(--slate);color:#fff;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,200,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(120,170,200,.09) 1px,transparent 1px);background-size:32px 32px}
+.hero .g{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:620px}
+.hero .l{padding:80px 40px 80px 0;display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(54px,7.6vw,112px)}
+.hero h1 span{color:var(--red)}
+.hero p{color:var(--txt);font-size:19px;max-width:540px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:26px}
+.hero .r{position:relative;margin-right:calc(-50vw + 50%);clip-path:polygon(14% 0,100% 0,100% 100%,0 100%)}
+.hero .r img{width:100%;height:100%;object-fit:cover;filter:saturate(1.1)}
+.spec{position:absolute;left:18%;bottom:34px;background:rgba(14,26,34,.92);border-left:4px solid var(--red);padding:18px 22px;max-width:330px}
+.spec div{display:flex;justify-content:space-between;gap:24px;border-bottom:1px dashed #3c5260;padding:6px 0;font-size:15px}
+.spec div:last-child{border-bottom:0}
+.spec span{color:#8fa3ad}
+.ticker{background:var(--red);color:#fff}
+.ticker .wrap{display:flex;flex-wrap:wrap;gap:8px 34px;justify-content:space-between;padding-top:16px;padding-bottom:16px;font:700 20px "Barlow Condensed";letter-spacing:.06em;text-transform:uppercase}
+section{padding:100px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:46px;flex-wrap:wrap}
+.sh h2{font-size:clamp(42px,5.6vw,74px);margin:0;color:var(--slate)}
+.sh p{max-width:520px;margin:0;color:#4f5f68}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:1px solid #dfe3e3;padding:34px 30px;position:relative;transition:.2s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(14,26,34,.45)}
+.card .code{position:absolute;top:0;right:0;background:var(--slate);color:#fff;padding:6px 12px}
+.card h3{font-size:34px;color:var(--slate);margin-top:14px}
+.card ul{list-style:none;padding:0;margin:18px 0 0}
+.card li{padding:9px 0 9px 24px;border-top:1px solid #eceeee;position:relative;font-size:15px}
+.card li:before{content:"";position:absolute;left:0;top:17px;width:10px;height:10px;background:var(--red);clip-path:polygon(0 0,100% 50%,0 100%)}
+.lab{background:var(--slate);color:#fff;position:relative}
+.lab:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(120,170,200,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(120,170,200,.07) 1px,transparent 1px);background-size:24px 24px}
+.lab .wrap{position:relative}
+.lab .sh h2{color:#fff}.lab .sh p{color:var(--txt)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #34505e;border-left:1px solid #34505e}
+.grid div{border-right:1px solid #34505e;border-bottom:1px solid #34505e;padding:18px 18px 20px;min-height:104px}
+.grid .mono{color:var(--red);display:block;margin-bottom:6px}
+.grid b{font-weight:600;font-size:16px}
+.hist{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.hist h2{font-size:clamp(42px,5.6vw,74px);color:var(--slate)}
+.steps{border-left:4px solid var(--slate)}
+.steps div{position:relative;padding:0 0 30px 34px}
+.steps div:before{content:"";position:absolute;left:-12px;top:6px;width:20px;height:20px;background:var(--red);transform:rotate(45deg)}
+.steps b{font:800 44px "Barlow Condensed";color:var(--slate);line-height:1}
+.steps p{margin:4px 0 0;color:#3d4c55}
+.area{background:var(--concrete)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 40px}
+.chips span{background:#fff;border:2px solid var(--slate);padding:10px 18px;font:700 20px "Barlow Condensed";text-transform:uppercase;letter-spacing:.04em}
+.offices{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.office{background:var(--slate);color:#fff;padding:34px;border-top:6px solid var(--red)}
+.office h3{font-size:32px}
+.office p{margin:6px 0;color:var(--txt)}
+.office a{color:#fff}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.team figure{margin:0;background:#fff;border:1px solid #dfe3e3}
+.team img{width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:top}
+.team figcaption{padding:18px 20px;border-top:4px solid var(--red)}
+.team b{font:800 26px "Barlow Condensed";text-transform:uppercase;display:block;color:var(--slate)}
+.team span{color:#5b6b74;font-size:15px}
+.certs{display:flex;gap:28px;align-items:center;flex-wrap:wrap;margin-top:50px;padding-top:30px;border-top:1px solid #d4d9d9}
+.certs img{height:80px;width:auto}
+.contact{background:var(--slate);color:#fff}
+.contact .g{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.contact h2{font-size:clamp(44px,6vw,82px)}
+.contact p{color:var(--txt)}
+form{background:#fff;color:#17222a;padding:36px;border-top:6px solid var(--red)}
+form h3{font-size:34px;color:var(--slate)}
+label{display:block;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:13px 14px;border:2px solid #cfd6d8;background:#fbfbfa;font:inherit}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;justify-content:center;margin-top:20px;border:0;cursor:pointer}
+.note{font-size:13px;color:#5b6b74;margin-top:10px}
+#ok{display:none;background:#e9f6ec;border:2px solid #23803c;padding:12px;margin-top:12px;font-size:15px}
+footer{background:#08121a;color:#8fa3ad;padding:34px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+@media(max-width:980px){
+ .links{display:none}.mnav{display:block;position:relative}
+ .mnav summary{list-style:none;cursor:pointer;background:var(--slate);color:#fff;font:700 16px "Barlow Condensed";letter-spacing:.08em;text-transform:uppercase;padding:10px 16px}
+ .mnav summary::-webkit-details-marker{display:none}
+ .mnav nav{position:absolute;right:0;top:48px;background:#fff;border:2px solid var(--slate);width:240px;display:flex;flex-direction:column}
+ .mnav nav a{padding:14px 16px;color:var(--slate);text-decoration:none;border-bottom:1px solid #e1e5e5;font-weight:600}
+ .hero .g{grid-template-columns:1fr;min-height:0}
+ .hero .l{padding:54px 0 40px}
+ .hero .r{margin:0 -24px;clip-path:polygon(0 8%,100% 0,100% 100%,0 100%);height:420px}
+ .spec{left:24px;right:24px;bottom:24px;max-width:none}
+ .cards,.team,.offices,.hist,.contact .g{grid-template-columns:1fr}
+ .hist{gap:30px}
+ .grid{grid-template-columns:1fr 1fr}
+ section{padding:70px 0}
+ form{padding:24px}
+}
+@media(max-width:520px){.two{grid-template-columns:1fr}.grid div{min-height:0;padding:14px}.ticker .wrap{font-size:17px;gap:6px 18px;justify-content:flex-start}.chips span{font-size:17px;padding:8px 12px}}
+</style>
+</head>
+<body>
+<div class="pv">Website preview prepared for Amarillo Testing &amp; Engineering by Bryan Byfield, Clear Site Solutions. Not the official site yet.</div>
+<header><div class="wrap nav">
+ <a class="brand" href="#top"><img src="img/logo.png" alt="AT&amp;E logo" width="52" height="52"><span><b>Amarillo Testing<br>&amp; Engineering</b></span></a>
+ <nav class="links"><a href="#services">Services</a><a href="#lab">Laboratory</a><a href="#history">History</a><a href="#team">Team</a><a class="btn" href="#contact">Request a proposal</a></nav>
+ <details class="mnav"><summary>Menu</summary><nav><a href="#services">Services</a><a href="#lab">Laboratory</a><a href="#history">History</a><a href="#team">Team</a><a href="#contact">Request a proposal</a></nav></details>
+</div></header>
+<main id="top">
+<section class="hero" style="padding:0"><div class="wrap g">
+ <div class="l">
+  <span class="mono" style="color:var(--red)">Geotechnical · Structural · Materials Testing</span>
+  <h1>Built on <span>solid ground</span> since 1972.</h1>
+  <p>Engineering consulting and construction materials testing for the Texas Panhandle, South Plains, North Texas and eastern New Mexico, backed by a full-service geotechnical laboratory.</p>
+  <div class="cta"><a class="btn" href="#contact">Request a proposal</a><a class="btn out" href="#services">Our services</a></div>
+ </div>
+ <div class="r"><img src="img/rebar.jpg" alt="Field technician walking a rebar mat on a construction site" width="1600" height="1067">
+  <div class="spec mono"><div><span>Established</span>1972</div><div><span>Offices</span>Amarillo · Wichita Falls</div><div><span>Lab</span>Full-service geotech</div></div>
+ </div>
+</div></section>
+<div class="ticker"><div class="wrap"><span>Amarillo</span><span>Lubbock</span><span>Midland / Odessa</span><span>Wichita Falls</span><span>Hobbs, NM</span></div></div>
+
+<section id="services"><div class="wrap">
+ <div class="sh"><h2>What we do</h2><p>On every project we get a clear definition of your goals and expectations, then coordinate with your team and regulatory entities to deliver the right engineering solution.</p></div>
+ <div class="cards">
+  <article class="card"><span class="code mono">GEO-01</span><h3>Geotechnical &amp; civil engineering</h3><p>From initial site investigation and concept drawings to final owner acceptance.</p><ul><li>Subsurface exploration &amp; characterization</li><li>Foundation design analysis</li><li>Earth structures &amp; retention ponds</li><li>Residential, commercial &amp; industrial forensic studies</li><li>Roadways &amp; railworks</li></ul></article>
+  <article class="card"><span class="code mono">CPS-02</span><h3>Construction phase services</h3><p>Full-time personnel to observe construction and provide QA/QC testing and observation.</p><ul><li>Resident representative / engineer</li><li>Review of project documents</li><li>Structural reinforcement inspection</li><li>Field concrete placement QA/QC observation</li></ul></article>
+  <article class="card"><span class="code mono">CMT-03</span><h3>Construction materials testing</h3><p>Where we started in 1972, and still at the core of what we do today.</p><ul><li>Soils, aggregate &amp; concrete testing</li><li>NRMCA plant &amp; truck certifications</li><li>Embedded anchor bolt pull testing</li><li>ASME &amp; AWS welding certifications</li></ul></article>
+ </div>
+</div></section>
+
+<section class="lab" id="lab"><div class="wrap">
+ <div class="sh"><h2>The laboratory</h2><p>Since 2015, specialized geotechnical laboratory and field testing that’s second to none in the Tri-State area (TX, NM, OK), from basic to complex tests.</p></div>
+ <div class="grid">
+  <div><span class="mono">Geotech</span><b>Direct shear</b></div>
+  <div><span class="mono">Geotech</span><b>California Bearing Ratio (CBR)</b></div>
+  <div><span class="mono">Geotech</span><b>Coefficient of permeability of soils</b></div>
+  <div><span class="mono">Field</span><b>Wenner 4-pin field resistivity</b></div>
+  <div><span class="mono">Aggregate</span><b>L.A. abrasion</b></div>
+  <div><span class="mono">Concrete</span><b>Freezing / thawing</b></div>
+  <div><span class="mono">Concrete</span><b>Setting time</b></div>
+  <div><span class="mono">Concrete</span><b>Mix batch weights design &amp; certification</b></div>
+  <div><span class="mono">Landfill</span><b>HDPE liner QA/QC destructive testing</b></div>
+  <div><span class="mono">Certification</span><b>NRMCA plant &amp; truck</b></div>
+  <div><span class="mono">Field</span><b>Embedded anchor bolt pull testing</b></div>
+  <div><span class="mono">Field</span><b>Bolt / nut torque testing</b></div>
+ </div>
+</div></section>
+
+<section id="history"><div class="wrap hist">
+ <div><span class="mono" style="color:var(--red)">Our history</span><h2>Five decades in the Panhandle.</h2><p>We’ve grown from a materials testing company into a geotechnical and structural engineering firm with a full-service laboratory, and we keep adding services to meet the needs of the industry.</p></div>
+ <div class="steps">
+  <div><b>1972</b><p>John Tillery founds Amarillo Testing Laboratory as a construction materials testing company.</p></div>
+  <div><b>1976</b><p>His son Ray Tillery purchases the company, adds geotechnical engineering and incorporates as Amarillo Testing &amp; Engineering.</p></div>
+  <div><b>2005</b><p>Oziel “Ozzie” Gonzalez becomes President and Owner, taking on larger projects and broader scopes.</p></div>
+  <div><b>2011</b><p>Structural engineering and construction services join the lineup.</p></div>
+  <div style="padding-bottom:0"><b>2015</b><p>The specialized geotechnical laboratory and field testing program becomes a reality.</p></div>
+ </div>
+</div></section>
+
+<section class="area"><div class="wrap">
+ <div class="sh"><h2>Two offices. One team.</h2><p>Serving the Texas Panhandle, South Plains, North Texas and eastern New Mexico.</p></div>
+ <div class="offices">
+  <div class="office"><span class="mono" style="color:#ff8a8f">Corporate office</span><h3>Amarillo</h3><p>1113 N. McMasters<br>Amarillo, Texas 79106</p><p><a href="tel:+18063742756">(806) 374-2756</a> · <a href="mailto:ate@amarillotesting.com">ate@amarillotesting.com</a></p></div>
+  <div class="office"><span class="mono" style="color:#ff8a8f">Branch office</span><h3>Wichita Falls</h3><p>2222 Sheppard Access Road<br>Wichita Falls, Texas 76306</p><p><a href="tel:+19407612284">(940) 761-2284</a> · <a href="mailto:tes@ateconsultants.com">tes@ateconsultants.com</a></p></div>
+ </div>
+</div></section>
+
+<section id="team"><div class="wrap">
+ <div class="sh"><h2>Our people</h2><p>Professional structural and geotechnical engineers and support staff. Success depends on their skills, values and commitment.</p></div>
+ <div class="team">
+  <figure><img src="img/oziel-gonzalez.jpg" alt="Oziel Gonzalez" loading="lazy" width="600" height="750"><figcaption><b>Oziel “Ozzie” Gonzalez</b><span>President &amp; Owner</span></figcaption></figure>
+  <figure><img src="img/rodolfo-mireles.jpg" alt="Rodolfo Mireles" loading="lazy" width="600" height="750"><figcaption><b>Rodolfo Mireles</b><span>Civil engineer · with AT&amp;E since 2011</span></figcaption></figure>
+  <figure><img src="img/jose-gonzalez.jpg" alt="Jose Gonzalez" loading="lazy" width="600" height="750"><figcaption><b>Jose Gonzalez</b><span>AT&amp;E team</span></figcaption></figure>
+ </div>
+ <div class="certs"><span class="mono">Certifications</span><img src="img/dbe.jpg" alt="Disadvantaged Business Enterprise certified" loading="lazy" width="267" height="254"><img src="img/texas-hub.jpg" alt="Texas Statewide Historically Underutilized Business Program" loading="lazy" width="500" height="148"></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap g">
+ <div><span class="mono" style="color:#ff8a8f">Start a project</span><h2>Let’s talk about your site.</h2><p>Whether we’re part of a large multi-discipline team or working directly for you, AT&amp;E is ready to meet your project goals. Send us the basics and we’ll get back to you as soon as possible.</p></div>
+ <form id="req" novalidate>
+  <h3>Request a proposal</h3>
+  <div class="two"><div><label for="n">Name</label><input id="n" autocomplete="name"></div><div><label for="c">Company</label><input id="c" autocomplete="organization"></div></div>
+  <div class="two"><div><label for="e">Email</label><input id="e" type="email" autocomplete="email"></div><div><label for="l">Project location</label><input id="l"></div></div>
+  <label for="s">Service needed</label><select id="s"><option>Geotechnical engineering</option><option>Structural engineering</option><option>Construction phase services</option><option>Materials testing / laboratory</option><option>Not sure yet</option></select>
+  <label for="m">Project details</label><textarea id="m" rows="4"></textarea>
+  <button class="btn" type="submit">Send request</button>
+  <div id="ok">Thanks! This is a preview, so nothing was sent. At launch this form will deliver straight to the AT&amp;E inbox.</div>
+  <p class="note">Preview only: this form is not connected yet. It will be wired to the office inbox when the site goes live.</p>
+ </form>
+</div></section>
+</main>
+<footer><div class="wrap"><div>Amarillo Testing &amp; Engineering, Inc. · 1113 N. McMasters, Amarillo, Texas 79106</div><div>Preview design by Clear Site Solutions.</div></div></footer>
+<script>document.getElementById('req').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block'});document.querySelectorAll('details.mnav a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})})</script>
+</body>
+</html>
